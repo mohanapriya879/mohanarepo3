@@ -24,6 +24,6 @@
 	"homepage": "https://github.com/microsoft/Web-Dev-For-Beginners#readme",
 	"devDependencies": {
 		"marked": "^18.4.1",
-		"playwright": "1.65.2"
+		"playwright": "1.66.0"
 	}
 }
